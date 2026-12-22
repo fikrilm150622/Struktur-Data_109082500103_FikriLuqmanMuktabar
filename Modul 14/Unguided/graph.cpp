@@ -54,19 +54,19 @@ adrNode FindNode(Graph G, infoGraph X) {
     return P;
 }
 
-// void PrintInfoGraph(Graph G) {
-//     adrNode P = G.first;
-//     while (P != NULL) {
-//         cout << "Node " << P->info << " terhubung ke: ";
-//         adrEdge E = P->firstEdge;
-//         while (E != NULL) {
-//             cout << E->Node->info << " ";
-//             E = E->Next;
-//         }
-//         cout << endl;
-//         P = P->Next;
-//     }
-// }
+void PrintInfoGraph(Graph G) {
+    adrNode P = G.first;
+    while (P != NULL) {
+        cout << "Node " << P->info << " terhubung ke: ";
+        adrEdge E = P->firstEdge;
+        while (E != NULL) {
+            cout << E->Node->info << " ";
+            E = E->Next;
+        }
+        cout << endl;
+        P = P->Next;
+    }
+}
 
 static void ResetVisited(Graph G) {
     adrNode P = G.first;
@@ -76,25 +76,25 @@ static void ResetVisited(Graph G) {
     }
 }
 
-// static void DFS(adrNode N) {
-//     N->visited = 1;
-//     cout << N->info << " ";
+static void DFS(adrNode N) {
+    N->visited = 1;
+    cout << N->info << " ";
 
-//     adrEdge E = N->firstEdge;
-//     while (E != NULL) {
-//         if (E->Node->visited == 0) {
-//             DFS(E->Node);
-//         }
-//         E = E->Next;
-//     }
-// }
+    adrEdge E = N->firstEdge;
+    while (E != NULL) {
+        if (E->Node->visited == 0) {
+            DFS(E->Node);
+        }
+        E = E->Next;
+    }
+}
 
-// void PrintDFS(Graph G, adrNode N) {
-//     if (N == NULL) return;
-//     ResetVisited(G);
-//     DFS(N);
-//     cout << endl;
-// }
+void PrintDFS(Graph G, adrNode N) {
+    if (N == NULL) return;
+    ResetVisited(G);
+    DFS(N);
+    cout << endl;
+}
 
 void PrintBFS(Graph G, adrNode N) {
     if (N == NULL) return;

@@ -26,10 +26,10 @@ struct Graph {
 void CreateGraph(Graph &G);
 void InsertNode(Graph &G, infoGraph X);
 void ConnectNode(adrNode N1, adrNode N2);
-// void PrintInfoGraph(Graph G);
+void PrintInfoGraph(Graph G);
 adrNode FindNode(Graph G, infoGraph X);
 
-// void PrintDFS(Graph G, adrNode N);
+void PrintDFS(Graph G, adrNode N);
 
 void PrintBFS(Graph G, adrNode N);
 

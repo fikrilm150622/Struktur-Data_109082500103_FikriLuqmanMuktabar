@@ -23,11 +23,11 @@ int main() {
     Hubungkan(G, 'F', 'H');
     Hubungkan(G, 'G', 'H');
 
-    // cout << "=== REPRESENTASI ADJACENCY LIST ===" << endl;
-    // PrintInfoGraph(G);
+    cout << "=== REPRESENTASI ADJACENCY LIST ===" << endl;
+    PrintInfoGraph(G);
 
-    // cout << "=== HASIL TRAVERSAL ===" << endl;
-    // PrintDFS(G, FindNode(G, 'A'));
+    cout << "=== HASIL TRAVERSAL ===" << endl;
+    PrintDFS(G, FindNode(G, 'A'));
 
     cout << "=== HASIL TRAVERSAL ===" << endl;
     PrintBFS(G, FindNode(G, 'A'));
